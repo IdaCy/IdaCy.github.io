@@ -131,6 +131,15 @@ h2 {
     align-items: baseline;
 }
 
+.paper-links {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-top: 0.35rem;
+    font-size: 0.9rem;
+    color: var(--green);
+}
+
 time {
     font-size: 0.875rem;
     font-weight: 600;
