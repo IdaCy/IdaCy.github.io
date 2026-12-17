@@ -3,88 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Website</title>
+    <title>Ida Caspary · AI safety research</title>
+    <meta name="description" content="Ida Caspary, PhD student at Imperial College London and OpenAI Safety Fellow in Berkeley. Research on AI evaluations, evaluation gaming and AI control.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kranky&amp;family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="static/styles.css">
-    <!--<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik+Vinyl&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Flavors&family=Rubik+Vinyl&display=swap" rel="stylesheet">-->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Flavors&family=Kranky&family=Rubik+Vinyl&display=swap" rel="stylesheet">
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header class="profile">
+        <img class="portrait" src="static/photo-min.png" alt="Ida Caspary" width="2048" height="2048">
+        <div>
+            <h1>Ida Caspary</h1>
+            <nav aria-label="Contact and links">
+                <a href="mailto:ida.caspary24@imperial.ac.uk">Email</a>
+                <a href="static/Ida-Caspary-Resume.pdf">Resume</a>
+                <a href="https://scholar.google.com/citations?user=TdIKtS8AAAAJ">Scholar</a>
+                <a href="https://github.com/IdaCy">GitHub</a>
+            </nav>
+        </div>
+        <ul class="interests">
+            <li>Cello in Imperial’s Sinfonietta</li>
+            <li>Bouldering, occasional triathlons</li>
+            <li>Journalism and storytelling</li>
+        </ul>
+        <video class="bike" muted autoplay loop playsinline poster="static/bike.png" aria-hidden="true">
+            <source src="static/bike.gif" type="video/webm" media="(prefers-reduced-motion: no-preference)">
+        </video>
+    </header>
+
     <main>
-        <div class="left-column">
-            <div class="header">
-                <h1>Ida Caspary</h1>
-            </div>
-            <div class="profile-pic">
-                <img src="static/photo-min.png" alt="My Picture">
-            </div>
-            <div class="research-group">
-                <p><a href="static/CV.html">CV</a> | <a href="https://esemsc-ifc24.github.io/" target="_blank">IMI Group</a> | <a href="https://github.com/IdaCy">GitHub</a></p>
-            </div>
-            <ul class="facts">
-                <li>Competitive Programming (Rust, Python, C++)</li>
-                <li>Cello at Imperial's Sinfonietta Orchestra</li>
-                <li>Practicing Triathlon (nonprofessionally)</li>
+        <section class="intro" aria-labelledby="hello">
+            <h2 id="hello">Hi! I’m <span>Ida.</span></h2>
+            <p>I’m a PhD student at Imperial College London and currently an <a href="https://openai.com/index/introducing-openai-safety-fellowship/">OpenAI Safety Fellow</a> in Berkeley, California.</p>
+            <p>I’m interested in how we can figure out what AI systems <em>can</em> and <em>would</em> do, and how much we can trust the methods we use to find out.</p>
+            <p>Lately, I’ve focused on what happens when models realise they’re being evaluated. Previously, as an Astra Research Fellow at Constellation, I worked on AI control. I studied how a coding agent, for example after a prompt injection, can spread malicious behaviour across a series of seemingly ordinary code changes.</p>
+        </section>
+
+        <section aria-labelledby="news">
+            <h2 id="news">News</h2>
+            <ol class="updates">
+                <li>
+                    <time datetime="2026-12">Dec 2026</time>
+                    <p>OpenAI gave me permission to share ten pages of my latest work, <a href="https://docs.google.com/document/d/1LBMI7v4MUg09bqYn_e6yLKods4DTPVBvw1lOtijR0aQ/edit?usp=sharing">How Well Can We Measure AI Evaluation Gaming?</a> I’m happy if you <a href="https://docs.google.com/document/d/1LBMI7v4MUg09bqYn_e6yLKods4DTPVBvw1lOtijR0aQ/edit?usp=sharing">leave a comment</a>!</p>
+                </li>
+                <li>
+                    <time datetime="2026-12">Dec 2026</time>
+                    <p>Our paper <cite>When and Why Do Distributed Attacks Evade Code Monitors?</cite> was accepted at <strong>ICLR 2027</strong>!</p>
+                </li>
+                <li>
+                    <time datetime="2026-12">Dec 2026</time>
+                    <p>I co-organised the <a href="https://llmgenealogy.com/">Model Genealogy Hackathon</a> in Berkeley. We had a great day trying to trace distilled models back to their teachers. Stay tuned for the write-up!</p>
+                </li>
+                <li>
+                    <time datetime="2026-11">Nov 2026</time>
+                    <p>Our paper <cite>Transferable Monitoring in AI Control</cite> was accepted at <strong>AAAI 2027</strong>!</p>
+                </li>
+                <li>
+                    <time datetime="2026-11">Nov 2026</time>
+                    <p>I won <strong>second prize</strong> at Robocurve and Pantograph’s AI Safety Evaluation Hackathon for robotics.</p>
+                </li>
+                <li>
+                    <time datetime="2026-10">Oct 2026</time>
+                    <p>I presented the Astra project I worked on with <a href="https://www.linkedin.com/in/josh~hills/">Josh Hills</a>, <a href="https://proceedings.colm.cc/paper_files/paper/2026/hash/3b6eaef68473fe46bc4197a6b4460042-Abstract-Conference.html">Distributed Attacks in Persistent-State AI Control</a>, as a <strong>spotlight at COLM 2026</strong>.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section aria-labelledby="background">
+            <h2 id="background">A little more about me</h2>
+            <p>After school, I moved to Scotland to study computing science at the University of Stirling. I spent a semester in Ottawa, worked at IBM alongside my studies and spent a summer at CERN in Geneva, researching what happens to physics data when you convert it between file formats.</p>
+            <p>I moved to London for my master’s and stayed at Imperial for my PhD with <a href="https://sites.google.com/view/rossella-arcucci/datalearning">Rossella Arcucci</a>. I also started a <a href="https://esemsc-ifc24.github.io/">mechanistic interpretability group</a> there. I came to California to work alongside people building and evaluating AI systems and see that research up close.</p>
+            <details>
+                <summary>Earlier research</summary>
+                <p>I helped <a href="https://arxiv.org/abs/2606.07157">estimate how long tasks take models without chain-of-thought reasoning</a> and worked on <a href="https://arxiv.org/abs/2604.03121">an independent safety evaluation of Kimi K2.5</a>. At MATS, Anton Poletaev and I built <a href="https://github.com/IdaCy/CoTFaithChecker">CoTFaithChecker</a> with mentorship from Neel Nanda to investigate when a model’s explanation reflects its reasoning.</p>
+            </details>
+        </section>
+
+        <section aria-labelledby="books">
+            <h2 id="books">Top of the book stack</h2>
+            <ul class="books">
+                <li><time datetime="2026-12-15">15 Dec 2026</time><span><a href="https://www.penguinrandomhouse.com/books/830518/the-idealized-brain-by-michael-d-kirchhoff/">The Idealized Brain</a> by Michael D. Kirchhoff</span></li>
+                <li><time datetime="2026-12-01">1 Dec 2026</time><span><a href="https://www.penguinrandomhouse.com/books/840468/god-ai-by-toby-walsh/9781685893019/">God AI</a> by Toby Walsh</span></li>
+                <li><time datetime="2026-11-17">17 Nov 2026</time><span><a href="https://www.penguinrandomhouse.com/books/771635/queens-of-code-by-eileen-buckholtz-foreword-by-mar-hicks/">Queens of Code</a> by Eileen Buckholtz</span></li>
+                <li><time datetime="2026-11-10">10 Nov 2026</time><span><a href="https://www.penguinrandomhouse.com/books/821154/the-bitter-struggle-by-ben-buchanan-and-tantum-collins/">The Bitter Struggle</a> by Ben Buchanan and Tantum Collins</span></li>
             </ul>
-            <div class="bike-drawing">
-                <video aria-label="A moving bike" autoplay muted loop playsinline>
-                    <source src="static/bike.gif" type="video/webm">
-                </video>
-            </div>
-        </div>
-        <div class="right-column">
-            <section class="about-me">
-                <h2>Welcome !</h2>
-                <p>I am Ida Caspary, a PhD student at Imperial College London. I am part of the <a href="https://sites.google.com/view/rossella-arcucci/datalearning" target="_blank">Data Learning group</a> at the Imperial Data Science Institute and of the Ada Lovelace Academy. My supervisor is the awesome Dr <a href="https://sites.google.com/view/rossella-arcucci/datalearning">Rossella Arcucci</a>. Currently, I am doing the <a href="https://openai.com/index/introducing-openai-safety-fellowship/" target="_blank">OpenAI Safety Fellowship</a> in California. I was previously doing Constellation's Astra Research Fellowship, mentored by Asa Cooper Stickland, on distributed attacks in AI control.</p><br>
-
-                <p>I'll proudly be presenting <a href="https://www.linkedin.com/in/josh~hills/" target="_blank">Josh</a>'s and my <a href="https://arxiv.org/abs/2607.02514" target="_blank">main Astra result</a> as a spotlighted paper at COLM!</p><br>
-
-                <p>My main research is on technical AI Safety. I am focusing on AI control and evaluations. I loved e.g. contributing to the large <a href="https://arxiv.org/pdf/2606.07157" target="_blank">No-CoT Time-Horizons study</a> and the <a href="https://arxiv.org/pdf/2604.03121" target="_blank">first full-scale evaluation of Kimi K2.5</a> back when it was freshly released. The focus of the <a href="https://esemsc-ifc24.github.io/" target="_blank">AI safety research group</a> I set up at Imperial College London is Mechanistic Interpretability. I'm still fascinated by those tools, and curiously following updates e.g. from Simplex and Goodfire, but mostly now trying to understand how we can efficiently + robustly + scalably detect what models are able to do and would realistically do in deployment. My other research interests include robotics / vision-language-action models, and cryptography, e.g. homomorphic encryption.</p><br>
-                
-                <p>I moved to Scotland after high school for my bachelor's in Computer Science. I spent one semester on exchange in Ottawa, Canada. For my dissertation project, I researched optimised legacy system upgrades, supervised by <a href="https://www.cs.stir.ac.uk/~cpm/">Dr Patrick Maier</a>. I upgraded the International Atomic Energy Agency (IAEA) software system of the wildlife radiation database maintained by the Environmental Radioactivity Laboratory (ERL).</p><br>
-
-                <p>I am also very fascinated by faithfulness in chain-of-thought research. As a MATS project, I developed, mentored by Neel Nanda and in collaboration with Anton Poletaev, a little investigative kit called <a href="https://github.com/IdaCy/CoTFaithChecker" target="_blank">CoTFaithChecker</a> - work that is still ongoing.</p>
-            </section>
-            <section class="about-me">
-                <h2>I'm a former</h2>
-                <ul>
-                    <li>CERNler – topic: Explorative Data Layout Analysis of Next-Generation High Energy Physics Datasets, on site at CERN, Switzerland</li>
-                    <li>IBMer – intern, then working student; worked 17 months at IBM Cognitive Analytics Consulting</li>
-                    <li>Bosch Working Student #LikeABosch – in the IT Department! most exciting time to be there, while it was built out to a fully automated semiconductor manufacturing plant</li>
-                    <li>Journalist – with ZDF, Sächsische Zeitung, SPIESSER, Tagesspiegel, and lots of uni/school newspapers. I love researching intriguing subjects.</li>
+            <details>
+                <summary>Further down the stack</summary>
+                <ul class="archive">
+                    <li><a href="https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/">Empire of AI</a></li>
+                    <li><a href="https://press.uchicago.edu/ucp/books/book/chicago/W/bo216378037.html">Wild Fictions</a></li>
+                    <li><a href="https://mitpress.mit.edu/9780262049955/what-is-intelligence/">What Is Intelligence?</a></li>
+                    <li><a href="https://globalreports.columbia.edu/books/the-triangle-of-power/">The Triangle of Power</a></li>
+                    <li><a href="https://www.goodreads.com/book/show/199153541-called-by-the-hills">Called by the Hills</a></li>
+                    <li><a href="https://www.penguin.co.uk/books/456117/frontierlands-by-sheffield-hazel/9781911709312">Frontierlands</a></li>
+                    <li><a href="https://www.penguinrandomhouse.com/books/688230/this-is-not-about-us-by-allegra-goodman/">This Is Not About Us</a></li>
+                    <li><a href="https://www.nature.com/articles/s42256-025-01001-1">AlphaTensor-Quantum</a></li>
+                    <li><a href="https://www.nature.com/articles/s42256-026-01179-y">VLMs vs Human Vision</a></li>
+                    <li><a href="https://www.amazon.com/Just-Kids-Patti-Smith/dp/0060936223">Just Kids</a></li>
+                    <li><a href="https://www.elisabethstorrs.com/buy-books/buybooks-fables-lies/">Fables &amp; Lies</a></li>
                 </ul>
-            </section>
-            <section class="research-interests">
-                <h2>Contact</h2>
-                <p>Meet me in person at Imperial's RSM! I'll usually be around somewhere on the first floor.</p>
-                <p>Email: ida[.]caspary24[at]imperial[.]ac[.]uk</p>
-            </section>
-            <section class="recommendations">
-                <h2>Top Of Book Stack</h2>
-                <ul>
-                    <li><a href="https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/" target="_blank">Empire of AI</a></li>
-                    <li><a href="https://press.uchicago.edu/ucp/books/book/chicago/W/bo216378037.html" target="_blank">Wild Fictions</a></li>
-                    <li><a href="https://mitpress.mit.edu/9780262049955/what-is-intelligence/" target="_blank">What Is Intelligence?</a></li>
-                    <li><a href="https://globalreports.columbia.edu/books/the-triangle-of-power/" target="_blank">The Triangle of Power</a></li>
-                    <li><a href="https://www.goodreads.com/book/show/199153541-called-by-the-hills" target="_blank">Called by the Hills</a></li>
-                    <li><a href="https://www.penguin.co.uk/books/456117/frontierlands-by-sheffield-hazel/9781911709312" target="_blank">Frontierlands</a></li>
-                    <li><a href="https://www.penguinrandomhouse.com/books/688230/this-is-not-about-us-by-allegra-goodman/" target="_blank">This Is Not About Us</a></li>
-                    <li><a href="https://www.nature.com/articles/s42256-025-01001-1" target="_blank">AlphaTensor-Quantum</a></li>
-                    <li><a href="https://www.nature.com/articles/s42256-026-01179-y" target="_blank">VLMs vs Human Vision</a></li>
-                    <li><a href="https://www.amazon.com/Just-Kids-Patti-Smith/dp/0060936223" target="_blank">Just Kids</a></li>
-                    <li><a href="https://www.elisabethstorrs.com/buy-books/buybooks-fables-lies/" target="_blank">Fables & Lies</a></li>
-                </ul>
-            </section>
-        </div>
+            </details>
+        </section>
     </main>
 </body>
 </html>
