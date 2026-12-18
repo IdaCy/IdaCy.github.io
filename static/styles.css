@@ -147,6 +147,47 @@ time {
     color: #546954;
 }
 
+#publications { scroll-margin-top: 2rem; }
+.publications li + li { margin-top: 1rem; }
+.publications cite {
+    display: block;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.4;
+    text-wrap: pretty;
+}
+.publications cite a { font-weight: inherit; }
+.publications li > p, .publications .authors {
+    margin-top: 0.18rem;
+    font-size: 0.9rem;
+}
+.publications li > p:not(.authors), .contributions {
+    color: #546954;
+}
+.contributions span { white-space: nowrap; }
+.authors summary {
+    display: block;
+    color: inherit;
+    font-weight: inherit;
+    text-decoration: none;
+}
+.authors summary::-webkit-details-marker { display: none; }
+.authors summary:hover { background: none; }
+.authors .toggle {
+    color: var(--green);
+    font-weight: 500;
+    white-space: nowrap;
+    text-decoration: underline #8ead91;
+    text-underline-offset: 0.18em;
+}
+.authors summary:hover .toggle { background: #f8efb7; }
+.authors:not([open]) summary span:last-child,
+.authors[open] summary span:not(:last-child) { display: none; }
+.authors p { margin-top: 0; }
+.contributions { margin-top: 1rem; font-size: 0.825rem; }
+.publications p a { white-space: nowrap; }
+.resources::before { content: "· "; }
+
 strong { font-weight: 700; color: var(--forest); }
 .books, .archive { list-style: disc; padding-left: 1.25rem; }
 .books li::marker, .archive li::marker { color: var(--green); }
@@ -182,5 +223,7 @@ summary { width: fit-content; cursor: pointer; }
 
 @media (max-width: 540px) {
     .updates li { grid-template-columns: 1fr; gap: 0.2rem; }
+    .resources { display: block; }
+    .resources::before { content: none; }
     .archive { columns: 1; }
 }
